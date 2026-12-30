@@ -1,2 +1,2 @@
-pypdf2
-pyqt5
+pypdf2==3.0.0
+pyqt5==5.15.11
